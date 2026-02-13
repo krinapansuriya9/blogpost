@@ -1,0 +1,83 @@
+/* Navbar niche proper gap mate */
+.container-post {
+  max-width: 1000px;
+  margin: 120px auto 40px auto;   
+  display: flex;
+  gap: 30px;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  position: relative;
+  z-index: 1;
+}
+
+/* Image section */
+.post-image {
+  flex: 1;
+}
+
+.post-image img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Content */
+.post-title {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.post-title h2 {
+  font-size: 26px;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.post-title p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.detail-buttons {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #3498db;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn1 {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #e74c3c;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .container-post {
+    flex-direction: column;
+    margin-top: 140px;  /* mobile navbar mate */
+  }
+
+  .post-image img {
+    height: 240px;
+  }
+}

@@ -1,0 +1,31 @@
+.container {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 5px;
+
+}
+/* Base styles for the whole app */
+.app {
+  min-height: 100vh; /* Full screen height */
+  width: 100%;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* LIGHT MODE (Default) */
+.app.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* DARK MODE */
+.app.dark {
+  background-color: #121212; /* Dark background */
+  color: #ffffff;            /* White text */
+}
+
+/* Ensure all your sections inside App use the inherited color */
+.content-area {
+  padding: 20px;
+}

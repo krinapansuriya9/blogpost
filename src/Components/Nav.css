@@ -1,0 +1,110 @@
+/* General Navbar Styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+    height: 70px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Light Mode Styles */
+.nav-light {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.nav-light .link {
+    color: #333333;
+}
+
+.nav-light .logo {
+    color: #1e1e94;
+}
+
+/* Dark Mode Styles */
+.nav-dark {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+.nav-dark .link {
+    color: #ffffff;
+}
+
+.nav-dark .logo {
+    color: #ffffff;
+}
+
+/* Navigation Links */
+.ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    gap: 25px;
+}
+
+.ul li {
+    margin: 0;
+}
+
+.link {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.link:hover {
+    opacity: 0.7;
+}
+
+/* Right Side Actions */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.mode-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    user-select: none;
+}
+
+/* User Initial Circle */
+.user-intial {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #ffdcae; /* Light orange type profile circle */
+    color: #16163f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+}
+
+.user-intial:hover {
+    transform: scale(1.05);
+}
+
+/* Toast Container adjustment if needed */
+.Toastify__toast-container {
+    z-index: 9999;
+}

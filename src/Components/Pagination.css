@@ -1,0 +1,37 @@
+.Pagenation-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin: 40px 0 10px;
+}
+.pagination-btn{
+    padding: 8px 18px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+}
+
+.pagination-btn.prev{
+    background: #a0a4ab;
+    color: #ffff;
+}
+
+.pagination-btn.next{
+    background-color: rgb(64, 64, 233);
+    color: #ffff;
+
+}
+.pagination-btn:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+
+}
+.pagination-info{
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
